@@ -1,0 +1,6 @@
+{
+  "name": "小红书正念视频生成器",
+  "description": "一款专为小红书等社交平台设计的正念冥想视频生成工具，支持从正念内容规划、精美脚本、AI分镜图生成到9:16视频在线预览、个性化背景音乐与呼吸引导动画的完整创作流程。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
